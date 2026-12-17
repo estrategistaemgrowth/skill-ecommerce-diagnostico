@@ -1,9 +1,9 @@
 ---
 name: ecommerce-diagnostico
-version: 2.0.0
-description: Diagnóstico completo de ecommerce com arquitetura multi-agente. 8 agentes especializados rodam em paralelo — conversão, performance, SEO, catálogo, checkout, marketing, retenção e operação. Cada agente usa frameworks do Obsidian da Agência Mavi. Entrega score por dimensão, quick wins e plano 30/60/90 dias. Use sempre que o usuário mencionar: loja online com baixa conversão, abandono de carrinho, diagnóstico de ecommerce, auditoria de loja, por que minha loja não vende, análise de loja virtual, revisão de checkout, ou queira melhorar resultados em qualquer plataforma (Tray, NuvemShop, Shopify, WooCommerce, VTEX, Mercado Shops).
-author: Agência Mavi
-website: https://agenciamavi.com.br
+version: 3.0.0
+description: Diagnóstico completo de ecommerce com arquitetura multi-agente. 8 agentes especializados rodam em paralelo — conversão, performance, SEO, catálogo, checkout, marketing, retenção e operação. Cada agente consulta a base de conhecimento em conhecimento/ (frameworks de growth, CRO, preço, aquisição, retenção e E-PSAAR). Entrega score por dimensão, quick wins e plano 30/60/90 dias. Use sempre que o usuário mencionar: loja online com baixa conversão, abandono de carrinho, diagnóstico de ecommerce, auditoria de loja, por que minha loja não vende, análise de loja virtual, revisão de checkout, ou queira melhorar resultados em qualquer plataforma (Tray, NuvemShop, Shopify, WooCommerce, VTEX, Mercado Shops).
+author: Robson Fernandes
+website: https://estrategistaemgrowth.com
 license: MIT
 compatibility: claude-code
 allowed-tools:
@@ -15,8 +15,8 @@ allowed-tools:
 
 # Diagnóstico de Ecommerce — Orquestrador Multi-Agente
 
-> Desenvolvido por **Agência Mavi** — Especialistas em crescimento para ecommerce.
-> Versão 2.0.0 | 8 Agentes Especializados com base no Obsidian
+> Desenvolvido por **Robson Fernandes** ([estrategistaemgrowth.com](https://estrategistaemgrowth.com)).
+> Versão 3.0.0 | 8 agentes especializados com base de conhecimento embutida
 
 ---
 
@@ -36,7 +36,7 @@ Orquestrador (este arquivo)
 Relatório Final Priorizado
 ```
 
-Cada agente lê seus arquivos do Obsidian como base de conhecimento e retorna um JSON estruturado com score, problemas e quick wins para sua dimensão.
+Cada agente lê seus arquivos de `~/.claude/skills/ecommerce-diagnostico/conhecimento/` como base de conhecimento e retorna um JSON estruturado com score, problemas e quick wins para sua dimensão.
 
 ---
 
@@ -101,7 +101,7 @@ Após receber os JSONs de todos os 8 agentes, consolide no seguinte formato:
 
 ```
 # Diagnóstico de Ecommerce — [Nome/URL da Loja]
-Agência Mavi | Data: [data] | Versão 2.0 Multi-Agente
+Data: [data] | Diagnóstico multi-agente v3.0
 
 ## Resumo Executivo
 [2-3 frases sobre o estado geral. Qual é o maior gap? Qual é a maior oportunidade?]
@@ -169,9 +169,9 @@ Se todos os problemas de Alto Impacto forem resolvidos:
 
 ---
 
-*Diagnóstico gerado pelo sistema multi-agente da Agência Mavi.*
-*Cada dimensão foi analisada por um agente especializado com base em frameworks proprietários.*
-*Para implementação assistida: agenciamavi.com.br*
+*Diagnóstico gerado pela skill ecommerce-diagnostico (github.com/estrategistaemgrowth-hub/skill-ecommerce-diagnostico).*
+*Cada dimensão foi analisada por um agente especializado.*
+*Para implementação assistida: estrategistaemgrowth.com*
 ```
 
 ---
@@ -183,4 +183,5 @@ Se todos os problemas de Alto Impacto forem resolvidos:
 3. **Impacto financeiro em foco** — cada problema deve ter estimativa de ganho em receita ou conversão
 4. **Quick wins primeiro** — o lojista precisa ver resultado rápido
 5. **Adaptar ao porte** — prioridades de R$30k/mês são diferentes de R$500k/mês
-6. **Citar o framework** — quando recomendar algo do Obsidian, mencionar o framework (ex: "Aplicando StoryBrand...")
+6. **Citar o framework** — quando recomendar algo da base de conhecimento, mencionar o framework (ex: "Aplicando StoryBrand...")
+7. **Não inventar número** — benchmark só com fonte; sem dado da loja, diga que é estimativa e o que precisaria medir
