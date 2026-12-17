@@ -34,7 +34,7 @@ Plataformas: Tray, Nuvemshop, Shopify, WooCommerce, VTEX e Mercado Shops.
 ## Instalação
 
 ```bash
-git clone https://github.com/estrategistaemgrowth-hub/skill-ecommerce-diagnostico.git
+git clone https://github.com/estrategistaemgrowth/skill-ecommerce-diagnostico.git
 cd skill-ecommerce-diagnostico
 
 # skill + base de conhecimento

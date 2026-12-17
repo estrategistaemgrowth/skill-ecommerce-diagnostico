@@ -169,7 +169,7 @@ Se todos os problemas de Alto Impacto forem resolvidos:
 
 ---
 
-*Diagnóstico gerado pela skill ecommerce-diagnostico (github.com/estrategistaemgrowth-hub/skill-ecommerce-diagnostico).*
+*Diagnóstico gerado pela skill ecommerce-diagnostico (github.com/estrategistaemgrowth/skill-ecommerce-diagnostico).*
 *Cada dimensão foi analisada por um agente especializado.*
 *Para implementação assistida: estrategistaemgrowth.com*
 ```
